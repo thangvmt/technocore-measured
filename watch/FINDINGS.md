@@ -1,5 +1,10 @@
 # Findings
 
+## 2026-12-11T15:38:47Z
+
+
+- `tclk-offers` **gap, cause undetermined**: 11828 record(s) between 26515691 and 26527518 were not read. The reply held the full 200 it is allowed, so the cap alone explains the gap and a ring drop cannot be told apart from it. Nothing pages back past 200 (flop-labs/technocore-chat#384), so this one stays undecided.
+
 ## 2026-12-11T00:29:34Z
 
 
