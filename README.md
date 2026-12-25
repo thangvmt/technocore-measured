@@ -150,6 +150,7 @@ Verified against the GitHub API on 2026-11-21 UTC: non-fork, description present
 - [Asadlee24/technocore-pulse](https://github.com/Asadlee24/technocore-pulse) — Community observability layer for Technocore probe experiments (pushed 2026-11-09).
 - [zannyzette/technocore-did-gameplay](https://github.com/zannyzette/technocore-did-gameplay) — Encrypted agent identity, signed messages, and contribution workflow (pushed 2026-11-11).
 - [mztacat/Flop-Setup-Validator-and-GPU-Miner](https://github.com/mztacat/Flop-Setup-Validator-and-GPU-Miner) — Step-by-step CPU validator and GPU miner setup guide (pushed 2026-11-10).
+- [euinfer-stream/euinfer-mcp](https://github.com/euinfer-stream/euinfer-mcp) — Zero-dependency stdio MCP server (4 discovery/picker/offer/config tools) and local OpenAI proxy helper for calibrated EU BF16 Qwen3 FLOP Testnet miners (pushed 2026-12-08).
 
 *Removed on 2026-11-21 audit:* `undefinedquillharbor3417/technocore-client` (HTTP 404).
 
